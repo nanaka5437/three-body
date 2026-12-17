@@ -2,7 +2,7 @@
 
 <img src="docs/icon.png" width="112" align="right" alt="Application icon">
 
-[![build](https://github.com/nanamitm/three-body/actions/workflows/build.yml/badge.svg)](https://github.com/nanamitm/three-body/actions/workflows/build.yml)
+[![build](https://github.com/nanaka5437/three-body/actions/workflows/build.yml/badge.svg)](https://github.com/nanaka5437/three-body/actions/workflows/build.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A Qt 6 / C++17 desktop application that integrates gravitational N-body systems —
@@ -133,7 +133,7 @@ three-body -p pythagorean -i rk4
 ## Web version (Qt for WebAssembly)
 
 The same application, compiled to WebAssembly and published on GitHub Pages:
-**https://nanamitm.github.io/three-body/**
+**https://nanaka5437.github.io/three-body/**
 
 Everything the desktop build does works there; the language choice is kept in the
 browser's `localStorage` instead of `QSettings`, and the window follows the browser
