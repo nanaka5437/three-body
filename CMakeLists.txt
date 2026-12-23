@@ -82,6 +82,13 @@ if(EMSCRIPTEN)
         QT_WASM_INITIAL_MEMORY "64MB"
     )
 
+    # 使う画像はアプリアイコンの ICO だけなので、他の画像形式・アイコン・TLS の
+    # プラグインはリンクしない。リンク時の最適化はサイズ優先にする。
+    qt_import_plugins(three-body
+        INCLUDE_BY_TYPE imageformats Qt6::QICOPlugin
+        EXCLUDE_BY_TYPE iconengines vectorimageformats tls)
+    target_link_options(three-body PRIVATE -Oz)
+
     configure_file(${CMAKE_CURRENT_SOURCE_DIR}/wasm/index.html
                    ${CMAKE_CURRENT_BINARY_DIR}/index.html COPYONLY)
 endif()
